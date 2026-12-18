@@ -1,6 +1,7 @@
 import { BookOpen, Boxes, Code2, Factory, Landmark, Network, ShieldCheck, Share2, RadioTower, SearchCheck } from "lucide-react";
 
 export const externalLinks = {
+  online: "https://app.yigraph.com",
   github: "https://github.com/iDC-NEU/YiGraph",
   docs: "https://idc-neu.github.io/YiGraphDocs",
   paper: "https://arxiv.org/abs/2602.21604",

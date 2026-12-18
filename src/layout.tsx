@@ -1,4 +1,4 @@
-import { Github, Menu, X } from "lucide-react";
+import { ArrowUpRight, Github, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { Logo } from "./components/Logo";
@@ -82,9 +82,15 @@ export function Layout() {
             {navItems.map(([label, to]) => (
               <NavLink key={to} to={to} end={to === "/"} onClick={() => setMenuOpen(false)}>{label}</NavLink>
             ))}
+            <a className="button button-primary nav-online-link" href={externalLinks.online} target="_blank" rel="noopener noreferrer" aria-label="在线使用易图（新窗口打开）" onClick={() => setMenuOpen(false)}>
+              在线使用 <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
           </nav>
           {menuOpen && <button className="menu-backdrop" aria-label="关闭导航遮罩" onClick={() => setMenuOpen(false)} />}
           <div className="header-actions">
+            <a className="button button-primary header-online-link" href={externalLinks.online} target="_blank" rel="noopener noreferrer" aria-label="在线使用易图（新窗口打开）">
+              在线使用 <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
             <a className="icon-button" href={externalLinks.github} target="_blank" rel="noreferrer" aria-label="访问 YiGraph GitHub" title="GitHub">
               <Github size={20} />
             </a>
